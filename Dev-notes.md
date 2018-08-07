@@ -1,0 +1,1 @@
+https://github.com/ThePhD/sol2/issues/692
